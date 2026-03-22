@@ -13,4 +13,10 @@ errored.tfstate
 # documents
 *.doc
 
+# Sensitive - Git mein nahi
+*.tfvars
+
+# Ye allow karo - template file
+!*.tfvars.example
+
 

@@ -1,0 +1,4 @@
+# Ye template file hai - dummy values hain
+slack_web_hook_url    = "https://hooks.slack.com/services/XXXX/XXXX/XXXX"
+rds_db_username       = "your-username"
+rds_db_parameter_name = "your-parameter-name"
